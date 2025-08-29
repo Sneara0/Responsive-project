@@ -1,0 +1,10 @@
+import React from 'react'
+
+export default function Contact(){
+    return(
+        <h1 className="text-3xl text-center mt-10">
+            contact page
+
+        </h1>
+    )
+}
